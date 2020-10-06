@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 * ### Why bink requires my location info?
   The weather feature in bink requires coordinates of your location in order to show accurate forecast info.
 * ### Why navbar is not visible after installing Bink for the first time?
